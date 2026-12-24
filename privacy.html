@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chính sách bảo mật | Privacy policy — MAXWIN</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f7f3ec; --paper:#fffdf9; --ink:#1f2a26; --soft:#5d6964; --line:#e2dacd;
+  --green:#1f5a4e; --green-2:#2f7d6e; --tint:#e6efe9; --gold:#b98a3e;
+  --r:14px; --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces','Be Vietnam Pro',serif;font-weight:600;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+[data-en]{display:none}
+html[data-lang="en"] [data-en]{display:revert}
+html[data-lang="en"] [data-vi]{display:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(247,243,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-family:'Fraunces',serif;font-weight:600;font-size:22px;letter-spacing:.14em;text-decoration:none;color:var(--green)}
+nav{margin-left:auto;display:flex;gap:22px;font-size:14.5px}
+nav a{text-decoration:none;color:var(--soft)}
+nav a:hover{color:var(--green)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:13px}
+.lang button{border:0;background:transparent;padding:6px 12px;cursor:pointer;font:inherit;color:var(--soft)}
+.lang button[aria-pressed="true"]{background:var(--green);color:#fff}
+.lang button:focus-visible, a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* hero */
+.hero{padding-block:72px 56px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(34px,5vw,56px);margin-bottom:18px}
+.lead{font-size:17px;color:var(--soft);max-width:54ch;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:var(--green);color:#fff}
+.btn.p:hover{background:var(--green-2)}
+.btn.s{border:1px solid var(--green);color:var(--green)}
+.legal-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 22px;box-shadow:0 18px 40px rgba(31,42,38,.07)}
+.legal-card h2{font-family:'Be Vietnam Pro',sans-serif;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:14px}
+.legal-card .name{font-family:'Fraunces',serif;font-size:21px;line-height:1.25;margin-bottom:4px}
+.legal-card .name2{color:var(--soft);font-size:14.5px;margin-bottom:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14.5px;border-top:1px solid var(--line);padding-top:16px}
+dt{color:var(--soft)} dd{font-weight:500}
+.num{font-variant-numeric:tabular-nums}
+
+/* sections */
+section{padding:64px 0}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+.head{max-width:62ch;margin-bottom:36px}
+.head h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px}
+.head p{color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.two p+p,.one p+p{margin-top:14px}
+.one{max-width:68ch;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--tint);border-radius:var(--r);padding:22px}
+.stat b{display:block;font-family:'Fraunces',serif;font-size:32px;color:var(--green);font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{font-size:14px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.card .body{padding:20px}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{font-size:14.5px;color:var(--soft)}
+.card p.buy{margin-top:14px}
+.card p.buy .btn{padding:10px 18px;font-size:14px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#efe8dc 0 14px,#f6f0e6 14px 28px);display:grid;place-items:center;text-align:center;padding:16px;font-size:13px;color:#8a7f6e;border-bottom:1px solid var(--line)}
+.photo.tall{aspect-ratio:4/5;border:1px solid var(--line);border-radius:var(--r)}
+.photo.has{padding:0;aspect-ratio:4/5;background:#efe8dc}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.step{border-top:2px solid var(--green);padding-top:14px;font-size:14.5px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:'Fraunces',serif;color:var(--gold);font-size:18px;margin-bottom:4px}
+.step b{display:block}
+.step span{color:var(--soft)}
+.channels{display:flex;flex-wrap:wrap;gap:10px}
+.channels span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;font-size:14.5px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.box h3{font-size:20px;margin-bottom:14px}
+.box dl{border:0;padding:0}
+.big{font-family:'Fraunces',serif;font-size:30px;color:var(--green);text-decoration:none;font-variant-numeric:tabular-nums}
+footer{background:var(--green);color:#dfe9e4;padding:40px 0;font-size:14px}
+footer .f{display:grid;grid-template-columns:1.4fr 1fr;gap:32px}
+footer b{color:#fff}
+footer a{color:#fff}
+footer .copy{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+@media (max-width:860px){
+  nav{display:none}
+  .lang{margin-left:auto}
+  .hero{padding-block:44px 36px}
+  .hero-grid,.two,.contact,footer .f{grid-template-columns:1fr;gap:28px}
+  .stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:44px 0}
+  dl{grid-template-columns:1fr;gap:2px 0} dd{margin-bottom:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>.doc{max-width:70ch;padding:56px 20px}.doc h1{font-size:34px;margin-bottom:20px}.doc h2{font-size:22px;margin:28px 0 8px}.doc p,.doc li{margin-top:10px}.doc ul{padding-left:20px}</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="index.html">MAXWIN</a></div></header>
+<main class="wrap doc">
+<h1>Chính sách bảo mật</h1>
+<p>CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MW (mã số thuế 1001302439) vận hành trang web này. Trang này nói rõ chúng tôi nhận thông tin gì của khách và dùng vào việc gì.</p>
+<h2>Thông tin chúng tôi nhận</h2>
+<ul><li>Họ tên, số điện thoại và địa chỉ nhận hàng khi quý khách đặt hàng qua điện thoại hoặc tin nhắn.</li><li>Nội dung quý khách trao đổi với chúng tôi về đơn hàng.</li></ul>
+<h2>Mục đích sử dụng</h2>
+<ul><li>Xác nhận, đóng gói và giao đơn hàng.</li><li>Liên hệ khi đơn hàng có thay đổi, đổi trả hoặc cần hỗ trợ sau mua.</li></ul>
+<h2>Chia sẻ thông tin</h2>
+<p>Chúng tôi chỉ chuyển họ tên, số điện thoại và địa chỉ cho đơn vị vận chuyển để giao hàng. Chúng tôi không bán thông tin khách hàng cho bên thứ ba.</p>
+<h2>Quyền của quý khách</h2>
+<p>Quý khách có thể yêu cầu xem, sửa hoặc xoá thông tin của mình bằng cách gọi 0398 943 344 hoặc gửi thư tới ctmaxwin@gmail.com.</p>
+<h2>Privacy policy (English)</h2>
+<p>MW PRODUCTION AND TRADING COMPANY LIMITED (Tax ID 1001302439) operates this website. When you place an order by phone or message we receive your name, phone number and delivery address, and use them only to confirm, pack and deliver the order and to support you afterwards. We pass these details to the delivery carrier for shipping and do not sell customer information. To view, correct or delete your information, call +84 398 943 344 or email ctmaxwin@gmail.com.</p>
+<h2>Liên hệ</h2>
+<p>Thửa đất số 734 tờ bản đồ số 25 thôn Đông Hòe, Xã Tân Tiến, Tỉnh Hưng Yên, Việt Nam</p>
+</main>
+</body>
+</html>
